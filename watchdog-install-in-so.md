@@ -2,7 +2,7 @@ Welcome to the watchdog wiki!
 ubuntu 14.05
 
 $ export LC_ALL=C
-$ pip install -e git://github.com/brokenseal/PyV8-OS-X#egg=pyv8
+$ sudo pip install -e git://github.com/brokenseal/PyV8-OS-X#egg=pyv8
 $ git clone https://github.com/emmetio/pyv8-binaries.git
 $ unzip pyv8-binaries/pyv8-linux64.zip (or unzip appropriate zip file based on kernal version)
 $ mv *PyV8* src/pyv8/pyv8/.
